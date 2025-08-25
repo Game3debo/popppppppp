@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>-Contact Us</title>
+</head>
+<style>
+body{
+    background-color: rgb(1, 1, 15);
+    margin: 0;
+    padding: 0;
+}
+.heading-container{
+   text-align: center;
+    margin-top: 50px;
+   
+}
+.headers{
+     font-size: 45px;
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgb(30, 145, 184);
+    height:35px;
+     margin:0;
+   
+}
+.logo{
+        position: absolute; /* Sticks to a spot on the page */
+        top: 10px;          /* Distance from the top */
+        left: 10px;         /* Distance from the left */
+        width: 50px;        /* Size */
+        height: 50px;
+        border-radius: 50%; /* Makes it round */
+        object-fit: cover;  /* Keeps the image from stretching */
+}
+.button-container button {
+            font-size: 25px;
+            font-family: sans-serif;
+            height: 40px;
+            width: 150px;
+            padding: 0 15px;
+            border-radius: 8px;
+            border: none;
+            background-color:  rgb(30, 145, 184);
+            color: white;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+.button-container button:hover {
+            background-color: blue;
+}
+h1{
+    color: white;
+}
+p{
+    color: white;
+}
+@media(max-width: 600px) {
+    .headers {
+        font-size:22px;   /* smaller text */
+        padding: 10px 15px;
+        height: auto;
+        justify-content: center;
+    }
+
+    .button-container button {
+        width: 90%;   /* buttons full width on phone */
+        max-width: 300px;
+        font-size: 16px;
+        height:40px;
+        margin:8px 0;
+    }
+
+    .logo {
+        width: 35px;
+        height: 35px;
+    }
+    .button-container{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-top:10px;
+    }
+    h1{
+        font-size: 20px;
+        text-align: center;
+    }
+    p{
+        font-size: 14px;
+        text-align: center;
+    }
+}
+
+</style>
+<body>
+<body>
+     <header class="headers">
+            <p style="margin-left: 25px;font-size: 35px;color: white;font-weight: bold;margin-bottom: 15px;">Agenda Pharmacy</p>
+    <nav>
+        <div class="list">
+            <ul>
+                <div class="button-container">
+            <button><a href="home.html" style="color: white;text-decoration: none;"target="_blank">HOME</a></button>
+            <button><a href="pharmacist.html" style="color: white;text-decoration: none;"target="_blank">OWNER</a></button>
+            <button><a href="about.html" style="color: white;text-decoration: none;"target="_blank">ABOUT</a></button>
+            <button><a href="services.html" style="color: white;text-decoration: none;"target="_blank">SERVICES</a></button>
+            <button><a href="contact.html" style="color: white;text-decoration: none;"target="_blank">CONTACT</a></button>
+            <a href="register.html"style="font-size: 15px; margin-top: 15px;">Sign In</a>
+            </div>
+        </ul>
+        </div>
+</nav>
+</header>
+<img src="logo.jpg" alt="Logo" class="logo">
+
+<h1>Contact Us on the following</h1>
+<p>Whatsapp: +234-803-723-3498</p>
+<p>Gmail: @ayospecie@gmail.com</p>
+</body>
+</html>

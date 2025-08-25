@@ -1,0 +1,187 @@
+/* Background */
+body {
+    background-image: url(pharm.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading container */
+.heading-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+h4 {
+    color: white;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 3.5rem;   /* scalable, not fixed 100px */
+    font-weight: bolder;
+    font-family: cursive;
+    color: white;
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* Top header bar */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 20px;
+    background-color: rgb(30, 145, 184);
+    height: auto;
+    position: relative;
+}
+
+/* General button style */
+button {  
+    font-size: 1.2rem;
+    padding: 15px 30px;
+    border-radius: 20px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;   /* centers instead of margin-left: 590px */
+}
+
+/* Navigation buttons */
+.button-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.button-container button {
+    font-size: 1rem;
+    font-family: sans-serif;
+    height: 40px;
+    padding: 0 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(30, 145, 184);
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.button-container button:hover {
+    background-color: blueviolet;
+}
+
+/* Paragraph text */
+p {
+    color: white;
+    font-size: 0.9rem;
+    font-style: italic;
+    text-align: center;
+    margin-top: 5px;
+}
+
+/* Help section */
+.help h2 {
+    text-align: center;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Example box */
+.red {
+    background-color: white;  /* added for visibility */
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    margin: 20px auto; /* centers it */
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Right-floating box */
+.define {
+    color: white;
+    border-radius: 20px;
+    margin-top: 20px;
+    float: right;
+    padding: 10px;
+}
+
+/* Lists */
+ul {
+    color: white;
+    list-style: none;
+    padding: 0;
+}
+
+/* Logo */
+.logo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* -----------------------------
+   📱 Responsive adjustments
+------------------------------ */
+
+/* Phones */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    button {
+        width: 90%;
+        font-size: 1rem;
+    }
+
+    .button-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .red {
+        width: 90%;
+    }
+
+    .define {
+        float: none;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .button-container button {
+        width: 120px;
+        font-size: 0.9rem;
+    }
+}
